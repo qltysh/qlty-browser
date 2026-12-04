@@ -90,6 +90,8 @@ to reload the extension in the browser to see changes.
 - Always run `qlty fmt` after making changes to ensure code style consistency.
 - Always run `qlty check` to verify code quality before committing changes.
 - Always run `tsc` to check TypeScript types.
+- After changing a `uses:` line in `.github/workflows/`, run `gh actions-lock`
+  and commit `.github/workflows/actions.lock` with the workflow.
 
 ## Key Integration Points
 
